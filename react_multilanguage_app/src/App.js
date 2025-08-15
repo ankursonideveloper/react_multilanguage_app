@@ -1,10 +1,10 @@
-import logo from './logo.svg';
-import './App.css';
+import Homepage from "./Components/Homepage";
 
 function App() {
   return (
-    <div>
-      <p className='bg-red-700'>HI</p>
+    // Centered layout with a light gray background
+    <div className="flex items-center justify-center min-h-screen bg-gray-100">
+      <Homepage />
     </div>
   );
 }
